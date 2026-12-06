@@ -1,0 +1,17 @@
+{
+  "E3 Kinematic calibration": {
+    "n_train": 60,
+    "n_test": 200,
+    "tracker_noise_mm": 0.2,
+    "test_err_before_mean_mm": 5.467801049080671,
+    "test_err_before_max_mm": 11.556252463303545,
+    "test_err_after_mean_mm": 0.3550381449270911,
+    "test_err_after_max_mm": 0.7710635166821178,
+    "improvement_pct": 93.50674719617341,
+    "fit_time_s": 2.38,
+    "cost": 3.3052482097570065e-06,
+    "nfev": 4,
+    "success": true
+  },
+  "E4 IK benchmark": "                method  success_rate  ...  mean_attempts  ms_per_target\n0  single start (home)      0.626667  ...       1.000000           46.9\n1     with 10 restarts      0.980000  ...       2.576667          177.6\n\n[2 rows x 5 columns]"
+}
